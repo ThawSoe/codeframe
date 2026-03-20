@@ -1,92 +1,125 @@
-import 'package:get/get.dart';
+import 'package:code_frame/core/localization/languages/en_us.dart';
 
 /// Localization keys with type-safe access
-/// Usage: Localization.forgotPassword.tr
+/// Usage: Localization.forgotPassword
 class Localization {
+  static final Map<String, String> _currentLanguage = enUS;
+
   // App
-  static String get appName => 'app_name'.tr;
-  static String get welcome => 'welcome'.tr;
-  
+  static String get appName =>
+      _currentLanguage['app_name'] ?? 'Customer Coupon';
+  static String get welcome => _currentLanguage['welcome'] ?? 'Welcome';
+
   // Authentication
-  static String get login => 'login'.tr;
-  static String get logout => 'logout'.tr;
-  static String get email => 'email'.tr;
-  static String get password => 'password'.tr;
-  static String get forgotPassword => 'forgot_password'.tr;
-  static String get signUp => 'sign_up'.tr;
-  static String get dontHaveAccount => 'dont_have_account'.tr;
-  static String get alreadyHaveAccount => 'already_have_account'.tr;
-  
+  static String get login => _currentLanguage['login'] ?? 'Login';
+  static String get logout => _currentLanguage['logout'] ?? 'Logout';
+  static String get email => _currentLanguage['email'] ?? 'Email';
+  static String get password => _currentLanguage['password'] ?? 'Password';
+  static String get forgotPassword =>
+      _currentLanguage['forgot_password'] ?? 'Forgot Password?';
+  static String get signUp => _currentLanguage['sign_up'] ?? 'Sign Up';
+  static String get dontHaveAccount =>
+      _currentLanguage['dont_have_account'] ?? "Don't have an account?";
+  static String get alreadyHaveAccount =>
+      _currentLanguage['already_have_account'] ?? 'Already have an account?';
+
   // Common Actions
-  static String get submit => 'submit'.tr;
-  static String get cancel => 'cancel'.tr;
-  static String get save => 'save'.tr;
-  static String get delete => 'delete'.tr;
-  static String get edit => 'edit'.tr;
-  static String get search => 'search'.tr;
-  static String get filter => 'filter'.tr;
-  static String get sort => 'sort'.tr;
-  static String get retry => 'retry'.tr;
-  static String get ok => 'ok'.tr;
-  static String get yes => 'yes'.tr;
-  static String get no => 'no'.tr;
-  
+  static String get submit => _currentLanguage['submit'] ?? 'Submit';
+  static String get cancel => _currentLanguage['cancel'] ?? 'Cancel';
+  static String get save => _currentLanguage['save'] ?? 'Save';
+  static String get delete => _currentLanguage['delete'] ?? 'Delete';
+  static String get edit => _currentLanguage['edit'] ?? 'Edit';
+  static String get search => _currentLanguage['search'] ?? 'Search';
+  static String get filter => _currentLanguage['filter'] ?? 'Filter';
+  static String get sort => _currentLanguage['sort'] ?? 'Sort';
+  static String get retry => _currentLanguage['retry'] ?? 'Retry';
+  static String get ok => _currentLanguage['ok'] ?? 'OK';
+  static String get yes => _currentLanguage['yes'] ?? 'Yes';
+  static String get no => _currentLanguage['no'] ?? 'No';
+
   // Status Messages
-  static String get loading => 'loading'.tr;
-  static String get error => 'error'.tr;
-  static String get success => 'success'.tr;
-  static String get warning => 'warning'.tr;
-  static String get info => 'info'.tr;
-  
+  static String get loading => _currentLanguage['loading'] ?? 'Loading...';
+  static String get error => _currentLanguage['error'] ?? 'Error';
+  static String get success => _currentLanguage['success'] ?? 'Success';
+  static String get warning => _currentLanguage['warning'] ?? 'Warning';
+  static String get info => _currentLanguage['info'] ?? 'Info';
+
   // Error Messages
-  static String get noData => 'no_data'.tr;
-  static String get noInternet => 'no_internet'.tr;
-  static String get serverError => 'server_error'.tr;
-  static String get unknownError => 'unknown_error'.tr;
-  static String get validationError => 'validation_error'.tr;
-  static String get unauthorized => 'unauthorized'.tr;
-  static String get notFound => 'not_found'.tr;
-  
+  static String get noData =>
+      _currentLanguage['no_data'] ?? 'No data available';
+  static String get noInternet =>
+      _currentLanguage['no_internet'] ?? 'No internet connection';
+  static String get serverError =>
+      _currentLanguage['server_error'] ?? 'Server error occurred';
+  static String get unknownError =>
+      _currentLanguage['unknown_error'] ?? 'Unknown error occurred';
+  static String get validationError =>
+      _currentLanguage['validation_error'] ?? 'Validation error';
+  static String get unauthorized =>
+      _currentLanguage['unauthorized'] ?? 'Unauthorized access';
+  static String get notFound => _currentLanguage['not_found'] ?? 'Not found';
+
   // Navigation
-  static String get home => 'home'.tr;
-  static String get profile => 'profile'.tr;
-  static String get settings => 'settings'.tr;
-  
+  static String get home => _currentLanguage['home'] ?? 'Home';
+  static String get profile => _currentLanguage['profile'] ?? 'Profile';
+  static String get settings => _currentLanguage['settings'] ?? 'Settings';
+
   // Settings
-  static String get language => 'language'.tr;
-  static String get theme => 'theme'.tr;
-  static String get darkMode => 'dark_mode'.tr;
-  static String get lightMode => 'light_mode'.tr;
-  static String get notifications => 'notifications'.tr;
-  
+  static String get language => _currentLanguage['language'] ?? 'Language';
+  static String get theme => _currentLanguage['theme'] ?? 'Theme';
+  static String get darkMode => _currentLanguage['dark_mode'] ?? 'Dark Mode';
+  static String get lightMode => _currentLanguage['light_mode'] ?? 'Light Mode';
+  static String get notifications =>
+      _currentLanguage['notifications'] ?? 'Notifications';
+
   // About
-  static String get about => 'about'.tr;
-  static String get version => 'version'.tr;
-  static String get contactUs => 'contact_us'.tr;
-  static String get privacyPolicy => 'privacy_policy'.tr;
-  static String get termsConditions => 'terms_conditions'.tr;
-  
+  static String get about => _currentLanguage['about'] ?? 'About';
+  static String get version => _currentLanguage['version'] ?? 'Version';
+  static String get contactUs => _currentLanguage['contact_us'] ?? 'Contact Us';
+  static String get privacyPolicy =>
+      _currentLanguage['privacy_policy'] ?? 'Privacy Policy';
+  static String get termsConditions =>
+      _currentLanguage['terms_conditions'] ?? 'Terms & Conditions';
+
   // Coupon specific
-  static String get coupons => 'coupons'.tr;
-  static String get myCoupons => 'my_coupons'.tr;
-  static String get availableCoupons => 'available_coupons'.tr;
-  static String get usedCoupons => 'used_coupons'.tr;
-  static String get expiredCoupons => 'expired_coupons'.tr;
-  static String get couponCode => 'coupon_code'.tr;
-  static String get discount => 'discount'.tr;
-  static String get expiryDate => 'expiry_date'.tr;
-  static String get redeemCoupon => 'redeem_coupon'.tr;
-  static String get couponRedeemed => 'coupon_redeemed'.tr;
-  static String get couponExpired => 'coupon_expired'.tr;
-  static String get invalidCoupon => 'invalid_coupon'.tr;
-  static String get viewDetails => 'view_details'.tr;
-  static String get termsAndConditions => 'terms_and_conditions'.tr;
-  
+  static String get coupons => _currentLanguage['coupons'] ?? 'Coupons';
+  static String get myCoupons => _currentLanguage['my_coupons'] ?? 'My Coupons';
+  static String get availableCoupons =>
+      _currentLanguage['available_coupons'] ?? 'Available Coupons';
+  static String get usedCoupons =>
+      _currentLanguage['used_coupons'] ?? 'Used Coupons';
+  static String get expiredCoupons =>
+      _currentLanguage['expired_coupons'] ?? 'Expired Coupons';
+  static String get couponCode =>
+      _currentLanguage['coupon_code'] ?? 'Coupon Code';
+  static String get discount => _currentLanguage['discount'] ?? 'Discount';
+  static String get expiryDate =>
+      _currentLanguage['expiry_date'] ?? 'Expiry Date';
+  static String get redeemCoupon =>
+      _currentLanguage['redeem_coupon'] ?? 'Redeem Coupon';
+  static String get couponRedeemed =>
+      _currentLanguage['coupon_redeemed'] ?? 'Coupon Redeemed Successfully';
+  static String get couponExpired =>
+      _currentLanguage['coupon_expired'] ?? 'This coupon has expired';
+  static String get invalidCoupon =>
+      _currentLanguage['invalid_coupon'] ?? 'Invalid coupon code';
+  static String get viewDetails =>
+      _currentLanguage['view_details'] ?? 'View Details';
+  static String get termsAndConditions =>
+      _currentLanguage['terms_and_conditions'] ?? 'Terms and Conditions';
+
   // Validation Messages
-  static String get emailRequired => 'email_required'.tr;
-  static String get emailInvalid => 'email_invalid'.tr;
-  static String get passwordRequired => 'password_required'.tr;
-  static String get passwordTooShort => 'password_too_short'.tr;
-  static String get passwordMismatch => 'password_mismatch'.tr;
-  static String get fieldRequired => 'field_required'.tr;
+  static String get emailRequired =>
+      _currentLanguage['email_required'] ?? 'Email is required';
+  static String get emailInvalid =>
+      _currentLanguage['email_invalid'] ?? 'Please enter a valid email';
+  static String get passwordRequired =>
+      _currentLanguage['password_required'] ?? 'Password is required';
+  static String get passwordTooShort =>
+      _currentLanguage['password_too_short'] ??
+      'Password must be at least 6 characters';
+  static String get passwordMismatch =>
+      _currentLanguage['password_mismatch'] ?? 'Passwords do not match';
+  static String get fieldRequired =>
+      _currentLanguage['field_required'] ?? 'This field is required';
 }
