@@ -8,7 +8,7 @@ class WelcomePage extends StatelessWidget {
     return Scaffold(
       body: Center(
         child: Text(
-          'Welcome from xyphatech',
+          'Welcome from clean architecture + getx',
           style: Theme.of(context).textTheme.headlineMedium,
         ),
       ),
