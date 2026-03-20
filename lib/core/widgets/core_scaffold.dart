@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:get/get.dart';
+import 'package:go_router/go_router.dart';
 
 class CoreScaffold extends StatelessWidget {
   final String? title;
@@ -51,7 +51,7 @@ class CoreScaffold extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       key: scaffoldKey,
-      appBar: appBar ?? (showAppBar ? _buildAppBar() : null),
+      appBar: appBar ?? (showAppBar ? _buildAppBar(context) : null),
       body: body,
       floatingActionButton: floatingActionButton,
       floatingActionButtonLocation: floatingActionButtonLocation,
@@ -66,7 +66,7 @@ class CoreScaffold extends StatelessWidget {
     );
   }
 
-  PreferredSizeWidget? _buildAppBar() {
+  PreferredSizeWidget? _buildAppBar(BuildContext context) {
     if (title == null && actions == null && leading == null) {
       return null;
     }
@@ -75,11 +75,12 @@ class CoreScaffold extends StatelessWidget {
       title: title != null ? Text(title!) : null,
       centerTitle: centerTitle,
       actions: actions,
-      leading: leading ??
-          (showBackButton && Get.currentRoute != '/'
+      leading:
+          leading ??
+          (showBackButton
               ? IconButton(
                   icon: const Icon(Icons.arrow_back),
-                  onPressed: onBackPressed ?? () => Get.back(),
+                  onPressed: onBackPressed ?? () => context.pop(),
                 )
               : null),
       automaticallyImplyLeading: showBackButton,

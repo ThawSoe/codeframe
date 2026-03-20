@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:code_frame/features/home/domain/entities/coupon_entity.dart';
+import 'package:code_frame/features/home/models/coupon_model.dart';
 
 class CouponCard extends StatelessWidget {
-  final CouponEntity coupon;
+  final Coupon coupon;
   final VoidCallback onRedeem;
 
   const CouponCard({super.key, required this.coupon, required this.onRedeem});
